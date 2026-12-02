@@ -115,7 +115,13 @@ Model hazırlığı, çevrimdışı kurulum ve sorun giderme için [kurulum kıl
 
 ## Ekran görüntüleri
 
-Mevcut demo kayıtları el iskeletini, FPS göstergesini ve canlı kamera üzerinde kılıcı gösteriyor. Bu kayıtlarda yüz göründüğü için dosyalar depoya alınmadı. Yüz görünmeyen demo kareleri için [çekim listesi](docs/images/README.md) hazır.
+Bu iki kare OpenCV debug penceresindeki gerçek el takibinden, aynı boyutta kırpıldı. Sarı işaretler el noktalarını, yeşil çizgiler el iskeletini, kırmızı işaret avuç merkezini gösteriyor. El kameraya yaklaşınca noktalar arasındaki piksel mesafesi artıyor. Prototip, kılıç ölçeğini hesaplarken bu farkı kullanıyor.
+
+| El kameradan uzakta | El kameraya yakın |
+| --- | --- |
+| ![Uzak konumda algılanan el noktaları ve avuç merkezi](docs/images/el-takibi-uzak.png) | ![Yakın konumda algılanan el noktaları ve avuç merkezi](docs/images/el-takibi-yakin.png) |
+
+[Diğer demo kareleri için çekim listesi](docs/images/README.md)
 
 ## Bilinen sorunlar
 
