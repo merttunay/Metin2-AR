@@ -113,15 +113,9 @@ Model hazırlığı, çevrimdışı kurulum ve sorun giderme için [kurulum kıl
 | `Q` | OpenCV debug penceresi | Python döngüsünü durdurur ve kamerayı serbest bırakır. |
 | `F5` / `⌘B` | Godot editörü | Ana sahneyi çalıştırır. |
 
-## Ekran görüntüleri
+## Demo
 
-Bu iki kare OpenCV debug penceresindeki gerçek el takibinden, aynı boyutta kırpıldı. Sarı işaretler el noktalarını, yeşil çizgiler el iskeletini, kırmızı işaret avuç merkezini gösteriyor. El kameraya yaklaşınca noktalar arasındaki piksel mesafesi artıyor. Prototip, kılıç ölçeğini hesaplarken bu farkı kullanıyor.
-
-| El kameradan uzakta | El kameraya yakın |
-| --- | --- |
-| ![Uzak konumda algılanan el noktaları ve avuç merkezi](docs/images/el-takibi-uzak.png) | ![Yakın konumda algılanan el noktaları ve avuç merkezi](docs/images/el-takibi-yakin.png) |
-
-[Diğer demo kareleri için çekim listesi](docs/images/README.md)
+[Demo çekim listesi](docs/images/README.md)
 
 ## Bilinen sorunlar
 
