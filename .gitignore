@@ -5,3 +5,52 @@ __pycache__/
 backups/
 main_backup.py
 *.bak
+
+# Python ve editör kalıntıları
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.log
+/wheelhouse/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.dmg
+
+# Yerel ayarlar ve erişim bilgileri
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+/secrets/
+/private/
+
+# Kişisel kamera çıktıları ve makineye özgü dosyalar
+/captures/
+/recordings/
+/docs/images/raw/
+*.mov
+*.mp4
+*.mkv
+*.avi
+*.webm
+
+# Yerel oyun varlıkları ve üretilen içe aktarma ayarları
+/assets/
+/godot/assets/weapons/
+/godot/assets/game-assets/
+/godot/build/
+/godot/exports/
