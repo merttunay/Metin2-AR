@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bqb7wixnc3a4v"]
+
+[ext_resource type="Script" uid="uid://bpgnp6hv1iab2" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://dlt1uha4ehnby" path="res://assets/weapons/zehir_kilici.glb" id="1_ig7tw"]
+
+[node name="Main" type="Node3D" unique_id=2041730015]
+script = ExtResource("1_0xm2m")
+
+[node name="ZehirKilici" parent="." unique_id=1273661369 instance=ExtResource("1_ig7tw")]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1656496147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 3)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1610762696]
+transform = Transform3D(0.8660254, -0.25, 0.4330127, 0, 0.8660254, 0.5, -0.5, -0.4330127, 0.75, 0, 0, 0)

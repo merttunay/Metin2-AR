@@ -1,0 +1,7 @@
+.venv/
+.godot/
+__pycache__/
+.DS_Store
+backups/
+main_backup.py
+*.bak
